@@ -1,0 +1,68 @@
+{
+	"info": {
+		"name": "Ejemplo TS 2 - CRUD Usuarios",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{ "key": "baseUrl", "value": "http://localhost:3000" }
+	],
+	"item": [
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [{ "key": "Content-Type", "value": "application/json" }],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"usuario\": \"admin\",\n  \"contrasena\": \"1234\"\n}"
+				},
+				"url": "{{baseUrl}}/api/auth/login"
+			}
+		},
+		{
+			"name": "Listar usuarios",
+			"request": {
+				"method": "GET",
+				"url": "{{baseUrl}}/api/usuarios"
+			}
+		},
+		{
+			"name": "Buscar usuario por ID",
+			"request": {
+				"method": "GET",
+				"url": "{{baseUrl}}/api/usuarios/1"
+			}
+		},
+		{
+			"name": "Agregar usuario",
+			"request": {
+				"method": "POST",
+				"header": [{ "key": "Content-Type", "value": "application/json" }],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"id\": 50,\n  \"nombre\": \"Luis\",\n  \"correo\": \"luis@gmail.com\",\n  \"edad\": 21,\n  \"rol\": \"ADMIN\",\n  \"estado\": \"activo\"\n}"
+				},
+				"url": "{{baseUrl}}/api/usuarios"
+			}
+		},
+		{
+			"name": "Actualizar usuario",
+			"request": {
+				"method": "PUT",
+				"header": [{ "key": "Content-Type", "value": "application/json" }],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"nombre\": \"Luis Actualizado\",\n  \"correo\": \"luis@gmail.com\",\n  \"edad\": 22,\n  \"rol\": \"ADMIN\",\n  \"estado\": \"activo\"\n}"
+				},
+				"url": "{{baseUrl}}/api/usuarios/50"
+			}
+		},
+		{
+			"name": "Eliminar usuario",
+			"request": {
+				"method": "DELETE",
+				"url": "{{baseUrl}}/api/usuarios/50"
+			}
+		}
+	]
+}

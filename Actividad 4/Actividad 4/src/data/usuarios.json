@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "nombre": "emilio",
+        "edad": 12,
+        "rol": "ADMIN",
+        "estado": "INACTIVO"
+    },
+    {
+        "id": 12,
+        "nombre": "eduardo",
+        "edad": 0,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 1,
+        "nombre": "eduardo",
+        "edad": 0,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 34,
+        "nombre": "cartagena",
+        "edad": 0,
+        "rol": "USUARIO",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 4,
+        "nombre": "Luis",
+        "correo": "luisalechan751@gmail.com",
+        "edad": 34,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 5,
+        "nombre": "l",
+        "correo": "lui@gmail.com",
+        "edad": 23,
+        "rol": "USUARIO",
+        "estado": "INACTIVO"
+    }
+]
